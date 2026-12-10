@@ -1,5 +1,3 @@
-Add Salary tab reference
-
 # Salary tab reference
 
 The Salary tab calculates your statutory deductions and monthly tax deduction (PCB) from your gross salary, so you can add your net pay as income.
@@ -28,3 +26,22 @@ Use this section when your pay changed during the year, for example when you sta
 | Accumulated PCB paid (X) | The total PCB you have paid for the year before the current month. |
 | Accumulated zakat (Z) | The total zakat you have paid for the year before the current month. |
 | Other reliefs via TP1 (LP) | Other tax reliefs you have claimed through the TP1 form, including this month. |
+
+## Estimated payslip
+
+The estimated payslip shows what you can expect to see on your payslip. Gross salary, EPF, SOCSO, LINDUNG 24 Jam, EIS and PCB are calculated automatically from your gross salary.
+
+| Field | Description |
+|---|---|
+| Net pay | Your pay after PCB and all other deductions. |
+| Add automatically every month | Switch this on if your salary is fixed every month. |
+| Payday (day of month) | Your payday each month. It does not affect the calculation. It is only extra information, as a reminder for yourself. |
+| Add net pay as income | Adds your net pay as income for the month shown. The app takes you to the Home tab, where a message confirms the amount added. Tap it once only. Each tap adds another income transaction. |
+
+### Notes
+
+This is an estimate for normal remuneration only. Bonuses and additional remuneration are not included. It follows the LHDN 2026 computerised MTD formula, the EPF Third Schedule (11%), and the PERKESO Act 4 and Act 800 contribution tables (RM6,000 wage ceiling).
+
+The amounts follow the official contribution tables, so they may differ slightly from a simple percentage of your gross salary.
+
+Check against your actual payslip.
