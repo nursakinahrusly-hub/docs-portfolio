@@ -29,19 +29,31 @@ Use this section when your pay changed during the year, for example when you sta
 
 ## Estimated payslip
 
-The estimated payslip shows what you can expect to see on your payslip. Gross salary, EPF, SOCSO, LINDUNG 24 Jam, EIS and PCB are calculated automatically from your gross salary.
+The estimated payslip shows what you can expect to see on your payslip. Gross salary, EPF, SOCSO, EIS and PCB are calculated automatically from your gross salary. LINDUNG 24 Jam appears only if you tick the box above, and zakat appears only if you enter an amount.
 
 | Field | Description |
 |---|---|
 | Net pay | Your pay after PCB and all other deductions. |
-| Add automatically every month | Switch this on if your salary is fixed every month. |
-| Payday (day of month) | Your payday each month. It does not affect the calculation. It is only extra information, as a reminder for yourself. |
-| Add net pay as income | Adds your net pay as income for the month shown. The app takes you to the Home tab, where a message confirms the amount added. Tap it once only. Each tap adds another income transaction. |
+| Add automatically every month | Switch this on if your salary is fixed every month. Switch it on before you tap "Add net pay as income". The app then adds the same net pay every month. |
+| Payday (day of month) | The day of the month your net pay is recorded as income. It is used as the date of the income transaction, and as the date each month when "Add automatically every month" is on. It does not affect the calculation. |
+| Add net pay as income | Adds your net pay as income for the current month, dated on your payday. The app takes you to the Home tab, where a message confirms the amount added. Tap it once only. Each tap adds another income transaction. |
 
 ### Notes
 
-This is an estimate for normal remuneration only. Bonuses and additional remuneration are not included. It follows the LHDN 2026 computerised MTD formula, the EPF Third Schedule (11%), and the PERKESO Act 4 and Act 800 contribution tables (RM6,000 wage ceiling).
+This is an estimate for normal remuneration only. Bonuses and additional remuneration are not included. It follows the LHDN 2026 computerised MTD formula, the EPF Third Schedule (11%), and the PERKESO Act 4 and Act 800 contribution tables (RM6,000 wage ceiling). SOCSO and EIS are not deducted in the PCB automatically because they are optional reliefs claimed through TP1.
 
 The amounts follow the official contribution tables, so they may differ slightly from a simple percentage of your gross salary.
 
 Check against your actual payslip.
+
+## Settings
+
+Tap the settings icon at the top right, next to the month arrows.
+
+| Field | Description |
+|---|---|
+| Fixed expenses | Add, edit or remove the expenses you pay every month. They appear in the Home tab, ready to tick off when you have paid. |
+| Categories | Create, rename or delete your own categories for expenses and income. |
+| Savings and debts | Track your savings goals and your debt repayments. |
+| Monthly budget (RM), optional | Set a monthly budget. It shows in the Insights tab. Leave it empty if you do not want one. |
+| Copy all transactions (CSV) | Copies all your transactions, so you can paste them into Excel or Google Sheets. |
