@@ -1,8 +1,18 @@
-Transactions tab reference
-==========================
+Transactions list reference
+===========================
 
-The Transactions tab lists every income and expense you have recorded for the month you are viewing.
+The transactions list shows every income and expense you have recorded for the month you are viewing.
 Use the month selector at the top to change the month.
+
+Open the list
+-------------
+
+There are two ways to open the list.
+
+- Tap the search icon at the top of the screen. The search box is ready for you to type.
+- Tap a category row on the Home tab. The list opens, filtered by that category.
+
+To go back, tap **Back to Home** at the top of the list.
 
 Search box
 ----------
