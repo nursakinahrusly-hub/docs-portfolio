@@ -65,7 +65,7 @@ You should see four figures: **Total expenses**, **Daily average**, **Biggest ca
 
 ## Step 6: Find and correct a transaction
 
-1. Tap **Transactions** in the bottom menu.
+1. Tap the search icon at the top of the screen.
 2. To find a transaction, type in the search box. It searches notes and category names.
 3. Use **All**, **Expenses** and **Income**, or the category list, to narrow the list.
 4. Tap a transaction to open it.
@@ -77,4 +77,4 @@ On Home, **Balance** shows how much you can still spend this month. Each time yo
 
 ## If something goes wrong
 
-**I tapped Add net pay as income twice.** The income is now added twice. Go to Transactions, open the extra net pay transaction and delete it.
+**I tapped Add net pay as income twice.** The income is now added twice. Tap the search icon, search for "Net pay", open the extra net pay transaction and delete it.
