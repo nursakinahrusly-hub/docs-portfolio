@@ -19,3 +19,4 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 - [Your first month with Kira-Kira](kira-kira-tutorial-first-month.md) (tutorial)
 - [Kira-Kira documentation](sphinx-docs/index.rst) (Sphinx source: all the documents above as one website)
 - [Monthly payroll SOP](sop-monthly-payroll-accura.md): a standard operating procedure for a fictional Singapore company
+- [Kira-Kira style guide](kira-kira-style-guide.md): writing rules for all the Kira-Kira documents
