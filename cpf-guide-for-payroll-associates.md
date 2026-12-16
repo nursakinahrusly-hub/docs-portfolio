@@ -1,4 +1,4 @@
-# CPF guide for Payroll Associate
+# CPF guide for payroll associates in Singapore
 
 > Shin Chan is a fictional employee. All names and amounts in the examples are made up for this portfolio. The CPF rules in this guide were checked against CPF Board pages on 16 December 2026. Always check the current rules on the CPF Board website before you submit.
 
