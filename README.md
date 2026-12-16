@@ -25,4 +25,4 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 ## Other samples
 
 - [Monthly payroll SOP](sop-monthly-payroll-accura.md) (standard operating procedure for a fictional Singapore company)
-- [CPF guide for Singapore employers](cpf-guide-for-singapore-employers.md) (how-to and reference, with a fictional worked example)
+- [CPF guide for payroll associates in Singapore](cpf-guide-for-payroll-associates.md) (how-to and reference, with a fictional worked example)
