@@ -17,3 +17,4 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 - [Transactions tab](kira-kira-reference-transactions-tab.md) (reference)
 - [Kira-Kira salary calculator: how it works](kira-kira-explanation-salary-calculator.md) (explanation)
 - [Your first month with Kira-Kira](kira-kira-tutorial-first-month.md) (tutorial)
+- [Kira-Kira documentation](sphinx-docs/index.rst) (Sphinx source: all the documents above as one website)
