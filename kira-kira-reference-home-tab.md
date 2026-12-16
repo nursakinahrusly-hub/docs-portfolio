@@ -1,6 +1,6 @@
 # Home tab reference
 
-The Home tab shows your income and expenses for the month you are viewing. Use the month selector at the top to change the month.
+The Home tab shows your income and expenses for the month you are viewing. Use the month selector at the top to change the month. To find a specific transaction, tap the search icon at the top.
 
 ## Summary
 
@@ -14,7 +14,7 @@ The Home tab shows your income and expenses for the month you are viewing. Use t
 
 Shows the income recorded for the month, grouped by category. Each row shows the category name, the number of transactions and the total amount. Income appears here when you add it from the Salary tab or with the + button.
 
-Tap a row to open the Transactions tab, filtered by that category.
+Tap a row to open the transactions list, filtered by that category.
 
 ## Fixed expenses
 
@@ -34,7 +34,7 @@ Each row shows the name of the expense, whether the amount is the same every mon
 
 ## Other expenses
 
-Shows all your expenses that are not in your fixed list, grouped by category. Examples are shopping, meals and snacks. Each row shows the category name, the number of transactions and the total amount. Tap a row to open the Transactions tab, filtered by that category.
+Shows all your expenses that are not in your fixed list, grouped by category. Examples are shopping, meals and snacks. Each row shows the category name, the number of transactions and the total amount. Tap a row to open the transactions list, filtered by that category.
 
 ## Add transaction (+ button)
 
