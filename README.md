@@ -19,7 +19,7 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 - [Transactions tab](kira-kira-reference-transactions-tab.md) (reference)
 - [Salary tab](kira-kira-reference-salary-tab.md) (reference)
 - [Kira-Kira salary calculator: how it works](kira-kira-explanation-salary-calculator.md) (explanation)
-- [Kira-Kira documentation](sphinx-docs/index.rst) (Sphinx source: the documents above as one website)
+- [Kira-Kira documentation website](https://nursakinahrusly-hub.github.io/docs-portfolio/) (all the documents above as one website; the Sphinx source is in the `sphinx-docs` folder)
 - [Kira-Kira style guide](kira-kira-style-guide.md) (writing rules for all the Kira-Kira documents)
 
 ## Other samples
