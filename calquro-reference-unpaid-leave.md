@@ -56,7 +56,7 @@ Calquro rounds each amount to the nearest sen (Malaysia) or cent (Singapore). Th
 **Malaysia**
 
 - **Calendar days (Employment Act s.18A):** pay is the salary for the days paid, divided by the days in the month. Calquro uses this method in the tutorial and by default.
-- **26-day daily rate (company practice):** the daily rate is the salary divided by 26. This is common company practice. The Act's own formula uses the days in the month.
+- **26-day daily rate (company practice):** the daily rate is the salary divided by 26. Some companies use this rate. The Act's own formula for an incomplete month (s.18A) uses the days in the month. The Act uses 26 days (monthly wage ÷ 26) for leave encashment and annual leave pay (s.60I).
 
 **Singapore**
 
@@ -84,7 +84,7 @@ Calquro shows these notes under the table. Each country has its own set.
 | Malaysia | Warning | Always | The Employment Act formula (s.18A) applies to employees on a monthly rate of pay in Peninsular Malaysia and Labuan, whatever the salary. In Sabah and Sarawak, check the local labour law. This uses the same method. |
 | Malaysia | Note | Always | Fines and penalty deductions are not allowed. |
 | Malaysia | Note | Always | Each amount is rounded to the nearest sen, and the total is the sum of the rounded lines. |
-| Malaysia | Note | 26-day rate | The 26-day rate is common company practice. The Act's own formula uses the days in the month. |
+| Malaysia | Note | 26-day rate | Some companies use a 26-day rate. The Act's own formula for an incomplete month (s.18A) uses the days in the month. The Act uses 26 days (monthly wage ÷ 26) for leave encashment and annual leave pay (s.60I). |
 | Singapore | Note | Approved no-pay leave | Formula from MOM: monthly gross rate of pay ÷ working days in the month × days actually worked. No-pay leave is treated as an incomplete month. Working days include public holidays that fall on a working day. Days worked include public holidays, paid hospitalisation leave and annual leave, if entitled. |
 | Singapore | Note | Approved no-pay leave | Working days are counted from the calendar: Sunday is the rest day, and a half-day Saturday counts as 0.5. If your table from MOM differs, type its number in the working days box. |
 | Singapore | Note | Unauthorised absence | Unauthorised absence is deducted at the gross rate of pay for one day: 12 × monthly gross ÷ (52 × days required a week). |

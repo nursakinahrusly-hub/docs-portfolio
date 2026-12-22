@@ -132,8 +132,10 @@ Methods and absence types
 
 -  **Calendar days (Employment Act s.18A):** pay is the salary for the days paid, divided by the
    days in the month. Calquro uses this method in the tutorial and by default.
--  **26-day daily rate (company practice):** the daily rate is the salary divided by 26. This is
-   common company practice. The Act's own formula uses the days in the month.
+-  **26-day daily rate (company practice):** the daily rate is the salary divided by 26. Some
+   companies use this rate. The Act's own formula for an incomplete month (s.18A) uses the days in
+   the month. The Act uses 26 days (monthly wage ÷ 26) for leave encashment and annual leave pay
+   (s.60I).
 
 **Singapore**
 
@@ -201,9 +203,13 @@ Calquro shows these notes under the table. Each country has its own set.
 |           |         |                       | nearest sen, and the total is the  |
 |           |         |                       | sum of the rounded lines.          |
 +-----------+---------+-----------------------+------------------------------------+
-| Malaysia  | Note    | 26-day rate           | The 26-day rate is common company  |
-|           |         |                       | practice. The Act's own formula    |
-|           |         |                       | uses the days in the month.        |
+| Malaysia  | Note    | 26-day rate           | Some companies use a 26-day rate.  |
+|           |         |                       | The Act's own formula for an       |
+|           |         |                       | incomplete month (s.18A) uses the  |
+|           |         |                       | days in the month. The Act uses 26 |
+|           |         |                       | days (monthly wage ÷ 26) for leave |
+|           |         |                       | encashment and annual leave pay    |
+|           |         |                       | (s.60I).                           |
 +-----------+---------+-----------------------+------------------------------------+
 | Singapore | Note    | Approved no-pay leave | Formula from MOM: monthly gross    |
 |           |         |                       | rate of pay ÷ working days in the  |
