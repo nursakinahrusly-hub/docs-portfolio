@@ -61,7 +61,7 @@ Calquro shows these notes under the table. Each country has its own set.
 
 | Country | Type | Text |
 |---|---|---|
-| Malaysia | Warning | The Employment Act formula (s.18A) covers employees earning RM4,000 or less a month and manual workers. For others, follow the contract. This uses the same method. |
+| Malaysia | Warning | The Employment Act formula (s.18A) applies to employees on a monthly rate of pay in Peninsular Malaysia and Labuan, whatever the salary. In Sabah and Sarawak, check the local labour law. This uses the same method. |
 | Malaysia | Note | Months before the last one show only the difference between the new and old salary, from the date the new salary starts. The last month shows the full month at the new salary. |
 | Malaysia | Note | Each amount is rounded to the nearest sen, and the total is the sum of the rounded lines. |
 | Malaysia | Note | These are wages only. Statutory contributions (EPF, SOCSO, EIS or CPF) are not calculated here. Check the official rules. |

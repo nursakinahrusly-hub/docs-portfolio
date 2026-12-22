@@ -54,7 +54,7 @@ Calquro shows a message instead of a result when it cannot work out the amounts.
 
 | Country | Type | Text |
 |---|---|---|
-| Malaysia | Warning | The Employment Act formula (s.18A) covers employees earning RM4,000 or less a month and manual workers. For others, follow the contract. This uses the same method. |
+| Malaysia | Warning | The Employment Act formula (s.18A) applies to employees on a monthly rate of pay in Peninsular Malaysia and Labuan, whatever the salary. In Sabah and Sarawak, check the local labour law. This uses the same method. |
 | Malaysia | Note | Each amount is rounded to the nearest sen, and the total is the sum of the rounded lines. |
 | Singapore | Note | Formula from MOM: monthly gross rate of pay ÷ working days in the month × days actually worked. No-pay leave is treated as an incomplete month. Working days include public holidays that fall on a working day. Days worked include public holidays, paid hospitalisation leave and annual leave, if entitled. |
 | Singapore | Note | Working days are counted from the calendar: Sunday is the rest day, and a half-day Saturday counts as 0.5. If your table from MOM differs, type its number in the working days box. |

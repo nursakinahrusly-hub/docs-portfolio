@@ -38,7 +38,7 @@ What counts as a day depends on the country.
 | Rest days | None counted | Sunday is a rest day. A half-day Saturday counts as 0.5. |
 | Basis | Employment Act 1955, section 18A | Ministry of Manpower (MOM) formula for an incomplete month |
 
-In Malaysia, the section 18A formula covers employees earning RM4,000 or less a month and manual workers. For other employees, follow the employment contract. The tile uses the same method for everyone.
+In Malaysia, the section 18A formula applies to employees on a monthly rate of pay in Peninsular Malaysia and Labuan, whatever the salary. In Sabah and Sarawak, check the local labour law. The tile uses the same method for everyone.
 
 In Singapore, MOM does not publish an example for a salary change. The tile applies the incomplete month formula to each period.
 
@@ -94,7 +94,7 @@ The result may differ from your payroll system for these reasons:
 - It does not calculate statutory contributions. EPF, SOCSO, EIS and CPF are not included, and in Malaysia PCB is not included.
 - In Singapore, working days are counted from the calendar. If MOM's working days table for the month gives a different number, the result will differ too.
 - MOM does not state a rounding rule for this case, so Calquro rounds to the nearest cent. If the MOM calculator differs by a cent, trust MOM.
-- In Malaysia, the section 18A formula covers employees earning RM4,000 or less a month and manual workers. For others, the employment contract decides.
+- In Malaysia, the section 18A formula applies in Peninsular Malaysia and Labuan. In Sabah and Sarawak, check the local labour law.
 
 Check the result against your payroll system and, for Singapore, against the MOM calculator.
 
