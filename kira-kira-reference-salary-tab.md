@@ -48,12 +48,15 @@ Check against your actual payslip.
 
 ## Settings
 
-Tap the settings icon at the top right, next to the month arrows.
+Tap the settings icon at the top right, next to the month arrows. To edit your fixed expenses, tap **Edit list** on the Home tab.
 
 | Field | Description |
 |---|---|
-| Fixed expenses | Add, edit or remove the expenses you pay every month. They appear in the Home tab, ready to tick off when you have paid. |
 | Categories | Create, rename or delete your own categories for expenses and income. |
 | Savings and debts | Track your savings goals and your debt repayments. |
+| Look | Choose **Auto**, **Light** or **Dark**. **Auto** follows your phone. Kira-Kira remembers your choice on this device. |
 | Monthly budget (RM), optional | Set a monthly budget. It shows in the Insights tab. Leave it empty if you do not want one. |
 | Copy all transactions (CSV) | Copies all your transactions, so you can paste them into Excel or Google Sheets. |
+| Export backup | Saves all your data as a file to your downloads. |
+| Import backup | Restores your data from a backup file. It replaces the data on this device. |
+| Paste backup | Restores your data from text copied with **Copy backup** in the old Kira-Kira. It replaces the data on this device. |

@@ -6,7 +6,7 @@ Technical writing samples by Nur Sakinah binti Rusly
 
 I am a payroll professional with 3 years of experience, and I recently completed an MBA. I am now building a technical writing portfolio.
 
-The documents in this repository describe Kira-Kira, an expense tracker web app that I built with the help of Claude. Kira-Kira includes a salary calculator for Malaysian statutory deductions: EPF, SOCSO, LINDUNG 24 Jam, EIS and PCB.
+The documents in this repository describe Kira-Kira, an expense tracker web app that I built with the help of Claude. You can use it at https://nursakinahrusly-hub.github.io/kira-kira/. Kira-Kira includes a salary calculator for Malaysian statutory deductions: EPF, SOCSO, LINDUNG 24 Jam, EIS and PCB.
 
 I wrote the documents myself, using the Diátaxis framework. Claude helped me edit the language and check my work against the app.
 
@@ -14,6 +14,7 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 
 - [Your first month with Kira-Kira](kira-kira-tutorial-first-month.md) (tutorial)
 - [Track your monthly finances in Kira-Kira](kira-kira-how-to-track-finances.md) (how-to guide)
+- [Move your data to the new Kira-Kira](kira-kira-how-to-move-data.md) (how-to guide)
 - [Home tab](kira-kira-reference-home-tab.md) (reference)
 - [Insights tab](kira-kira-reference-insights-tab.md) (reference)
 - [Transactions list](kira-kira-reference-transactions-tab.md) (reference)

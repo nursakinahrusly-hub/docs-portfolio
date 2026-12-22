@@ -20,7 +20,8 @@ People use Kira-Kira to record their own expenses and check their money, so they
 | You tap **Save** and no date is chosen | Pick a date first. | Please select a date. | "Select" matches the date field the user sees. |
 | You delete a category that still has transactions | This category is in use. Move or delete its transactions and fixed expenses first. | No change | It says what happened and what to do. |
 | You tap **Copy all transactions (CSV)** and the browser blocks the copy | Your browser blocked the copy. | No change | The app cannot know why the browser blocked it, so it cannot give a reliable next step. |
-| Your data cannot be synced to your account | Your data is saved in this browser only. | Your data could not be synced and is saved in this browser only. | It says that the sync failed. The user cannot fix this on screen, so the message describes where the data is. |
+| You paste or import something that is not a backup | This is not a Kira-Kira backup. | No change | It says what is wrong. The user knows to check what they pasted or chose. |
+| You tap **Restore** with nothing pasted | Paste your backup first. | No change | It says what to do. |
 | Your storage is full | Storage is full. Delete some old data first. | No change | It says what happened and what to do. |
 
 ## Empty screens

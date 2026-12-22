@@ -7,6 +7,8 @@ that. You can estimate your payslip and calculate your PCB. All in one app.
 
 This documentation is for anyone who uses Kira-Kira. If you are new, start with the tutorial.
 
+You can use Kira-Kira at https://nursakinahrusly-hub.github.io/kira-kira/.
+
 .. toctree::
    :caption: Tutorial
    :maxdepth: 1
@@ -18,6 +20,7 @@ This documentation is for anyone who uses Kira-Kira. If you are new, start with 
    :maxdepth: 1
 
    howto-track-finances
+   howto-move-data
 
 .. toctree::
    :caption: Reference

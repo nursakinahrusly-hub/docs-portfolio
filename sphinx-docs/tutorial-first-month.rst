@@ -5,7 +5,7 @@ This tutorial takes you through your first month in Kira-Kira, an expense tracke
 your fixed expenses, work out your net pay, record an expense, and check how much you can still
 spend this month.
 
-Your data is saved separately for each user.
+Your data is saved in your browser, on the device you use. It is not sent anywhere. To keep a copy, see :doc:`howto-move-data`.
 
 Before you begin
 ----------------
