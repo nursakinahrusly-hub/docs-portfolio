@@ -26,12 +26,16 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 
 ## Calquro documentation
 
-Calquro is a free payroll calculator for Malaysia and Singapore. I built it with the help of Claude. These five documents describe Calquro.
+Calquro is a free payroll calculator for Malaysia and Singapore. I built it with the help of Claude. These nine documents describe Calquro.
 
 - [Calquro: Your first calculation](calquro-tutorial-first-calculation.md) (tutorial)
 - [Calquro: Work out a late salary change](calquro-how-to-late-salary-change.md) (how-to guide)
 - [Calquro Salary change reference](calquro-reference-salary-change.md) (reference)
 - [Calquro Unpaid leave reference](calquro-reference-unpaid-leave.md) (reference)
+- [Calquro New hire or leaver reference](calquro-reference-new-hire-or-leaver.md) (reference)
+- [Calquro Leave encashment reference](calquro-reference-leave-encashment.md) (reference)
+- [Calquro Leave balance reference](calquro-reference-leave-balance.md) (reference)
+- [Calquro Working days reference](calquro-reference-working-days.md) (reference)
 - [Calquro Salary change: how it works](calquro-explanation-salary-change.md) (explanation)
 
 ## Other samples
