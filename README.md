@@ -24,6 +24,13 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 - [Kira-Kira documentation website](https://nursakinahrusly-hub.github.io/docs-portfolio/) (all the documents above as one website; the Sphinx source is in the `sphinx-docs` folder)
 - [Kira-Kira style guide](kira-kira-style-guide.md) (writing rules for all the Kira-Kira documents)
 
+## Calquro documentation
+
+Calquro is a free payroll calculator for Malaysia and Singapore. I built it with the help of Claude. These two documents describe its Salary change tile.
+
+- [Calquro Salary change reference](calquro-reference-salary-change.md) (reference)
+- [Calquro Salary change: how it works](calquro-explanation-salary-change.md) (explanation)
+
 ## Other samples
 
 - [Monthly payroll SOP](sop-monthly-payroll-accura.md) (standard operating procedure for a fictional Singapore company)
