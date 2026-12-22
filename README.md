@@ -26,8 +26,9 @@ I wrote the documents myself, using the Diátaxis framework. Claude helped me ed
 
 ## Calquro documentation
 
-Calquro is a free payroll calculator for Malaysia and Singapore. I built it with the help of Claude. These three documents describe its Salary change tile.
+Calquro is a free payroll calculator for Malaysia and Singapore. I built it with the help of Claude. These four documents describe Calquro.
 
+- [Calquro: Your first calculation](calquro-tutorial-first-calculation.md) (tutorial)
 - [Calquro: Work out a late salary change](calquro-how-to-late-salary-change.md) (how-to guide)
 - [Calquro Salary change reference](calquro-reference-salary-change.md) (reference)
 - [Calquro Salary change: how it works](calquro-explanation-salary-change.md) (explanation)
