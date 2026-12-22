@@ -41,9 +41,10 @@ Calquro is a free payroll calculator for Malaysia and Singapore. I built it with
 
 ## Hirelah documentation
 
-Hirelah is a free guide for small employers in Malaysia who are hiring their first staff. I built it with the help of Claude. These three documents describe Hirelah.
+Hirelah is a free guide for small employers in Malaysia who are hiring their first staff. I built it with the help of Claude. These four documents describe Hirelah.
 
 - [Hirelah: Your first hire](hirelah-tutorial-first-hire.md) (tutorial)
+- [Hirelah: Fill in and copy the offer letter](hirelah-how-to-offer-letter.md) (how-to)
 - [Hirelah reference](hirelah-reference.md) (reference)
 - [How Hirelah keeps its information accurate](hirelah-explanation-accuracy.md) (explanation)
 

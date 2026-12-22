@@ -15,6 +15,12 @@ Hirelah: https://nursakinahrusly-hub.github.io/hirelah/
    tutorial-first-hire
 
 .. toctree::
+   :caption: How-to guide
+   :maxdepth: 1
+
+   howto-offer-letter
+
+.. toctree::
    :caption: Reference
    :maxdepth: 1
 
